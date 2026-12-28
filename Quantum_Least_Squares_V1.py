@@ -59,9 +59,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -2875,17 +2875,17 @@ Coherent Seven-Body Amplitude | Exact Global MAP
 loto7_4744_k103.csv
 VALIDACIJA | LS 1.79224048 | NLL 16.54994889
 TEST       | LS 1.79228359 | NLL 16.55064384
-NEXT       | 14 22 24 25 26 27 29
+NEXT       | 14 x 24 y 26 z 29
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | LS 1.79225744 | NLL 16.55022827
 TEST       | LS 1.79229710 | NLL 16.55091029
-NEXT       | 02 05 20 25 32 33 35
+NEXT       | 02 x 20 y 32 z 35
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | LS 1.79213358 | NLL 16.54746019
 TEST       | LS 1.79212439 | NLL 16.54787805
-NEXT       | 04 07 13 21 28 31 34
+NEXT       | 04 x 13 y 28 z 34
 
 ==================================================================
 """
